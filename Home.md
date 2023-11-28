@@ -1,6 +1,6 @@
 # Databáze mrtvých webových zdrojů
 
-Tato wiki slouží pro dokumentaci databáze mrtvých webů. 
+Tato wiki slouží pro dokumentaci **Databáze mrtvých webových zdrojů**. 
 
 ### Projektové odkazy
 
