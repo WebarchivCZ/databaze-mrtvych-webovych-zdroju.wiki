@@ -28,6 +28,8 @@ Databáze mrtvých webových zdrojů zobrazuje údaje získané prostřednictví
 - Github: <https://github.com/WebarchivCZ/extinct-websites>
 - Wiki: <https://github.com/WebarchivCZ/extinct-websites/wiki/Popis-aplikace>
 
+<div class="page"/>
+
 ### Popis API
 
 Základní popis api je na [wiki Extinct Websites](https://github.com/WebarchivCZ/extinct-websites/wiki/Popis-API)
