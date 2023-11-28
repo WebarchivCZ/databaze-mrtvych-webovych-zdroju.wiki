@@ -4,7 +4,7 @@ Specializovaná veřejná databáze **Databáze mrtvých webových zdrojů** zob
 
 ### Hlavní komponenty specializované databáze
 
-- **Seeder** - kurátorská aplikace a webové stránky webarchivu
+- **Seeder** - kurátorská aplikace a webové stránky Webarchivu
 - **Extinct Websites** - aplikace pro automatizované řešení identifikace a popisu mrtvých webových zdrojů
 
 ## Seeder
