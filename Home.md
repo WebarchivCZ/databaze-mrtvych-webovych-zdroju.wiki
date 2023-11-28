@@ -1,13 +1,13 @@
-Tato wiki slouží pro dokumentaci databáze mrtvých webů.
+Tato wiki slouží pro dokumentaci databáze mrtvých webů. 
 
-### Technická dokumentace
+### Projektové odkazy
 
-placeholder
+- [Databáze](https://www.webarchiv.cz) *placeholder*
 
-### Uživatelská dokumentace
+### Odkazy na dokumentaci
 
-placeholder
+- [Technická dokumentace](https://github.com/WebarchivCZ/exxtinct-websites-docs/wiki/Technick%C3%A1%E2%80%90dokumentace)
 
-### PDF verze
+- [Uživatelská dokumentace](https://github.com/WebarchivCZ/exxtinct-websites-docs/wiki/U%C5%BEivatelsk%C3%A1%E2%80%90dokumentace)
 
-placeholder
+- [PDF verze]() *placeholder*
