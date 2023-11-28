@@ -1,4 +1,4 @@
-## Databáze mrtvých webových zdrojů - Technická dokumentace
+# Databáze mrtvých webových zdrojů - Technická dokumentace
 
 Specializovaná veřejná databáze **Databáze mrtvých webových zdrojů** zobrazuje ve strukturované formě údaje o zaniklých webových zdrojích archivovaných Webarchivem Národní knihovny ČR. Databáze je integrovaná do kurátorské aplikace **Seeder** a  zobrazuje údaje získané prostřednictvím aplikace **Extinct Websites**. Obě aplikace byly navrženy jako open source, zdrojové kódy a dokumentace jsou volně dostupné v repozitářích na githubu. Informace o webových zdrojích, které jsou aplikací Extinct Websites identifikovány jako mrtvé, jsou prostřednictvím API přenášeny do Seederu a prostřednictvím **Databáze mrtvých webových zdrojů** jsou interpretovány veřejnosti - <https://www.webarchiv.cz/mrtve-weby>.
 
