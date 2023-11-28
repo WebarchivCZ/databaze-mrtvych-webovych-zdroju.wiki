@@ -15,7 +15,9 @@ Data z Extinct Websites se pravidelně nahrávají do aplikace Seeder pomocí vl
 
 ### Technická dokumentace pro seeder
 
-Seeder je samostatná aplikace. Dokumentaci lze nalést na: <https://github.com/WebarchivCZ/Seeder>
+- Github: <https://github.com/WebarchivCZ/Seeder>
+- Wiki: <https://github.com/WebarchivCZ/Seeder/wiki>
+- ReadTheDocs: <https://seeder.readthedocs.io/en/latest/>
 
 ## Extinct Websites
 
