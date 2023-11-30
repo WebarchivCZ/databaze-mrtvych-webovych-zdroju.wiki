@@ -39,8 +39,9 @@ Pro použití s Databází mrtvých webových zdrojů je důležité přiřadit 
 ```
  http://url-aplikace/api/v2/?type=seeder
 ```
+<div class="page"/>
 
-### Databáze mrtvých webových zdrojů
+## Databáze mrtvých webových zdrojů
 
 Databáze mrtvých webových zdrojů: https://www.webarchiv.cz//mrtve-weby
 
