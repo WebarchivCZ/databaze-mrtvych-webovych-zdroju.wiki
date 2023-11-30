@@ -1,6 +1,6 @@
 # Databáze mrtvých webových zdrojů - Uživatelská příručka
 
-Databáze **Mrtvé webové zdroje** je specializovanou veřejnou databází, která zobrazuje ve strukturované formě údaje získané prostřednictvím aplikace Extinct Websites. Jejím cílem je podat zprávu o zanikajícím webovém obsahu prostřednictvím statistik, z nichž si bude možné udělat představu o trendech v průběhu času. Databáze zahrnuje zdroje vyhodnocené jako zaniklé v konkrétním čase. Vzhledem k proměnlivé povaze webu (webové stránky zanikají, obnovují svou činnost, svůj obsah mění nebo přesouvají na jinou adresu) nelze žádný zdroj definitivně označit za mrtvý.
+**Databáze mrtvých webových zdrojů** je specializovanou veřejnou databází, která zobrazuje ve strukturované formě údaje získané prostřednictvím aplikace Extinct Websites. Jejím cílem je podat zprávu o zanikajícím webovém obsahu prostřednictvím statistik, z nichž si bude možné udělat představu o trendech v průběhu času. Databáze zahrnuje zdroje vyhodnocené jako zaniklé v konkrétním čase. Vzhledem k proměnlivé povaze webu (webové stránky zanikají, obnovují svou činnost, svůj obsah mění nebo přesouvají na jinou adresu) nelze žádný zdroj definitivně označit za mrtvý.
 
 Databáze obsahuje několik parametrů, které vychází z API naší aplikace Extinct websites. Níže je vypsán seznam:
 
