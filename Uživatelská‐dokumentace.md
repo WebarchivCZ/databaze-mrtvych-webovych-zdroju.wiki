@@ -10,15 +10,22 @@ Databáze obsahuje několik parametrů, které vychází z API naší aplikace E
 - Datum, od kterého webový zdroj evidujeme
 - Index mrtvosti - index, kterým vyhodnocujeme ohrožení zdroje, který se skládá z několika parametrů (metadata stránek, obsah stránek, informace z whois databáze). Pokud se objevuje „křížek“, index mrtvosti se nepodařilo vypočítat z důvodu nedostatku dat.
 
+***
+
 ![Snímek obrazovky 2023-11-30 v 14 25 51](https://github.com/WebarchivCZ/databaze-mrtvych-webovych-zdroju/assets/62152053/9f0e97e1-4b60-4a97-9dff-3291203a34c7)
 _Obr.1 Hlavním ukazatelem je graf umožňující zobrazit úhyn webů v čase. Dále zobrazujeme jako důležitý údaj počet dosavadně identifikovaných mrtvých webů a procentuální vyjádření z celkového počtu sledovaných webových stránek._
+
+***
 
 ![Snímek obrazovky 2023-11-30 v 14 26 19](https://github.com/WebarchivCZ/databaze-mrtvych-webovych-zdroju/assets/62152053/29f309e9-3c68-4c0b-9497-69ef269ae66b)
 _Obr.2 Dále zobrazujeme uživateli dvě hlavní tabulky – seznam mrtvých webů celkově, jenž lze stáhnout ve formátu CSV plus seznam všech trackovatelných webů (Obr.3), taktéž dostupný ke stažení k CSV. Totéž se bude po dosažení ročního limitu tvořit jako souhrnná statistika/zpráva pro jednotlivé minulé roky. (Obr.4.)_
 
+***
+
 ![Snímek obrazovky 2023-11-30 v 14 26 44](https://github.com/WebarchivCZ/databaze-mrtvych-webovych-zdroju/assets/62152053/4ef84651-a670-4224-adcf-b0888ac57255)
 _Obr.3_
 
+***
 
 ![Snímek obrazovky 2023-11-30 v 14 24 25](https://github.com/WebarchivCZ/databaze-mrtvych-webovych-zdroju/assets/62152053/74e73f78-2208-4c91-84d3-5be437a5532c)
 _Obr. 4 Uzavřená zpráva za daný uplnynulý rok._
