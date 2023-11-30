@@ -28,6 +28,7 @@ _Obr.3_
 ***
 
 ![Snímek obrazovky 2023-11-30 v 14 24 25](https://github.com/WebarchivCZ/databaze-mrtvych-webovych-zdroju/assets/62152053/74e73f78-2208-4c91-84d3-5be437a5532c)
+
 _Obr. 4 Uzavřená zpráva za daný uplnynulý rok._
 
 
