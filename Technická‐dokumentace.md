@@ -39,3 +39,19 @@ Pro použití s Databází mrtvých webových zdrojů je důležité přiřadit 
 ```
  http://url-aplikace/api/v2/?type=seeder
 ```
+
+### Databáze mrtvých webových zdrojů
+
+Databáze mrtvých webových zdrojů: https://www.webarchiv.cz//mrtve-weby
+
+Cílem vzniku Databáze mrtvých webových zdrojů je podat zprávu o zanikajícím webovém obsahu a nabídnout statistiky, z nichž si bude možné udělat představu o trendech zanikajících webových zdrojů v průběhu času. Databáze interpretuje data získaná z aplikace Extinct Websites, jejímž smyslem je nastavení agendy dlouhodobého pravidelného trackování zanikajících webových zdrojů a evidování příslušných metadat. Vzniku databáze předcházel výzkum a metodologické uchopení pojmu mrtvý webový zdroj, popsané v článku O mrtvých webových zdrojích. Jak identifikovat a sledovat zaniklý webový obsah? Z průzkumu vyplývá, že s ohledem na proměnlivou povahu webu nelze mrtvý web striktně vymezit. Při interpretaci dat z databáze je proto nutné mít na paměti, že žádný web nelze definitivně označit za mrtvý. Pro určování stavu webových zdrojů byl navržen tzv. Index mrtvosti. Jedná se o automatizované řešení, jednotlivé hodnoty jsou průbežně upravovány dle potřeb vyplývajících z praxe. 
+
+Databáze obsahuje několik parametrů, které vychází z API naší aplikace Extinct websites. Níže je vypsán seznam:
+
+* URL - seznam URL adres zdrojů prolinkovaných na archivní kopie Webarchivu
+* Datum zjištěného úmrtí - datum, kdy jsme zjistili úhyn webového zdroje
+* Stavový kód - poslední zjištěný HTTPS kód
+* Datum, od kterého webový zdroj evidujeme
+* Index mrtvosti - index, kterým vyhodnocujeme ohrožení zdroje, který se skládá z několika parametrů (metadata stránek, obsah stránek, informace z whois databáze)
+
+Důležitým zobrazovacím prvkem je graf umožňující zobrazit úhyn webů v čase – jednotky. Web dále zobrazuje jako hlavní údaj počet dosavadně identifikovaných mrtvých webů a procentuální vyjádření z celkového počtu sledovaných webových stránek. Dále nabízíme uživateli dvě tabulky, které se obě dají uložit jako CSV – seznam mrtvých webů celkově a seznam všech trackovaných webů. Každý rok se také uloží statistika úhynu webů daného roku, neboť statistiky dosavadní jsou generované dynamicky.
