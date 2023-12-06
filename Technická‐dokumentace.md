@@ -34,7 +34,7 @@ Databáze mrtvých webových zdrojů zobrazuje údaje získané prostřednictví
 
 Základní popis api je na [wiki Extinct Websites](https://github.com/WebarchivCZ/extinct-websites/wiki/Popis-API)
 
-Pro použití s Databází mrtvých webových zdrojů je důležité přiřadit parametru `type` na hodnotu `seeder`, tedy:
+Pro propojení s Databází mrtvých webových zdrojů je důležité přiřadit parametru `type` hodnotu `seeder`, tedy:
 
 ```
  http://url-aplikace/api/v2/?type=seeder
