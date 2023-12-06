@@ -4,14 +4,14 @@ Specializovaná veřejná databáze **Databáze mrtvých webových zdrojů** zob
 
 ### Hlavní komponenty specializované databáze
 
-- **Seeder** - kurátorská aplikace a webové stránky Webarchivu
+- **Seeder** - kurátorská aplikace pro správu zdrojů, sklizní a webových stránek Webarchivu
 - **Extinct Websites** - aplikace pro automatizované řešení identifikace a popisu mrtvých webových zdrojů
 
 ## Seeder
 
 Databáze mrtvých webových zdrojů je integrovaná do kurátorské aplikace Seeder, která slouží pro správu webových zdrojů, licenčních smluv, rejstříku vydavatelů webových stránek, harmonogramu sklizní a správu webových stránek Webarchivu NK ČR. Aplikace byla vyvinuta na míru potřebám Webarchivu. Je napsána v programovacím jazyku Python s využitím frameworku Django. Pro uložení svých dat využívá databázi PostgresSQL.
 
-Data z Extinct Websites se pravidelně nahrávají do aplikace Seeder pomocí vlastního REST API rozhraní. Data se následně zobrazují uživatelům aplikace ve formě statistik, tabulek a interaktivního grafu, který využívá knihovnu Chart.js.
+Data z Extinct Websites se pravidelně nahrávají do aplikace Seeder pomocí vlastního REST API rozhraní. Data se následně zobrazují uživatelům aplikace ve formě statistik, tabulek a interaktivního grafu, který využívá knihovnu Chart.js, na webové stránce Webarchivu.
 
 ### Technická dokumentace pro seeder
 
@@ -45,7 +45,7 @@ Pro použití s Databází mrtvých webových zdrojů je důležité přiřadit 
 
 Databáze mrtvých webových zdrojů: https://www.webarchiv.cz//mrtve-weby
 
-Cílem vzniku Databáze mrtvých webových zdrojů je podat zprávu o zanikajícím webovém obsahu a nabídnout statistiky, z nichž si bude možné udělat představu o trendech zanikajících webových zdrojů v průběhu času. Databáze interpretuje data získaná z aplikace Extinct Websites, jejímž smyslem je nastavení agendy dlouhodobého pravidelného trackování zanikajících webových zdrojů a evidování příslušných metadat. Vzniku databáze předcházel výzkum a metodologické uchopení pojmu mrtvý webový zdroj, popsané v článku O mrtvých webových zdrojích. Jak identifikovat a sledovat zaniklý webový obsah? Z průzkumu vyplývá, že s ohledem na proměnlivou povahu webu nelze mrtvý web striktně vymezit. Při interpretaci dat z databáze je proto nutné mít na paměti, že žádný web nelze definitivně označit za mrtvý. Pro určování stavu webových zdrojů byl navržen tzv. Index mrtvosti. Jedná se o automatizované řešení, jednotlivé hodnoty jsou průbežně upravovány dle potřeb vyplývajících z praxe. 
+Cílem vzniku Databáze mrtvých webových zdrojů je podat zprávu o zanikajícím webovém obsahu a nabídnout statistiky, z nichž si bude možné udělat představu o trendech zanikajících webových zdrojů v průběhu času. Databáze interpretuje data získaná z aplikace Extinct Websites, jejímž smyslem je nastavení agendy dlouhodobého pravidelného trackování zanikajících webových zdrojů a evidování příslušných metadat. Vzniku databáze předcházel výzkum a metodologické uchopení pojmu mrtvý webový zdroj, popsané v článku _O mrtvých webových zdrojích. Jak identifikovat a sledovat zaniklý webový obsah?_ Z průzkumu vyplývá, že s ohledem na proměnlivou povahu webu nelze mrtvý web striktně vymezit. Při interpretaci dat z databáze je proto nutné mít na paměti, že žádný web nelze definitivně označit za mrtvý. Pro určování stavu webových zdrojů byl navržen tzv. Index mrtvosti. Jedná se o automatizované řešení, jednotlivé hodnoty jsou průbežně upravovány dle potřeb vyplývajících z praxe. 
 
 Databáze obsahuje několik parametrů, které vychází z API naší aplikace Extinct websites. Níže je vypsán seznam:
 
