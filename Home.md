@@ -13,3 +13,15 @@ Tato wiki slouží pro dokumentaci **Databáze mrtvých webových zdrojů**.
 - [PDF verze technická](https://github.com/WebarchivCZ/databaze-mrtvych-webovych-zdroju/blob/main/Technick%C3%A1%E2%80%90dokumentace.pdf)
 
 - [PDF verze uživatelská](https://github.com/WebarchivCZ/databaze-mrtvych-webovych-zdroju/blob/main/U%C5%BEivatelsk%C3%A1%E2%80%90dokumentace.pdf)
+
+
+***
+
+# Dead Web Resources Database
+This wiki is used to document the Dead Web Resources Database.
+
+- [Database](https://www.webarchiv.cz/cs/mrtve-weby)
+
+### Documentation
+- [Technical documentation](https://github.com/WebarchivCZ/databaze-mrtvych-webovych-zdroju/wiki/Technick%C3%A1%E2%80%90dokumentace)
+- [User documentation](https://github.com/WebarchivCZ/databaze-mrtvych-webovych-zdroju/wiki/U%C5%BEivatelsk%C3%A1%E2%80%90dokumentace)
