@@ -20,7 +20,7 @@ Tato wiki slouží pro dokumentaci **Databáze mrtvých webových zdrojů**.
 # Dead Web Resources Database
 This wiki is used to document the Dead Web Resources Database.
 
-- [Database][(https://www.webarchiv.cz/cs/mrtve-weby](https://webarchiv.cz/en/extinct-websites))
+- [Database](https://webarchiv.cz/en/extinct-websites)
 
 ### Documentation
 - [Technical documentation](https://github.com/WebarchivCZ/databaze-mrtvych-webovych-zdroju/wiki/Technical-documentation)
