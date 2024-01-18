@@ -10,6 +10,9 @@ Databáze obsahuje několik parametrů, které vychází z API naší aplikace E
 - Datum, od kterého webový zdroj evidujeme
 - Index mrtvosti - index, kterým vyhodnocujeme ohrožení zdroje, který se skládá z několika parametrů (metadata stránek, obsah stránek, informace z whois databáze). Pokud se objevuje „křížek“, index mrtvosti se nepodařilo vypočítat z důvodu nedostatku dat.
 
+**Kontroly lze nastavit dle potřeb kurátora, rychlost kontrol je ovlivněna technickými podmínkami, jako je výkon serveru a vytížení sítě.**
+
+
 ***
 
 ![Snímek obrazovky 2023-11-30 v 14 25 51](https://github.com/WebarchivCZ/databaze-mrtvych-webovych-zdroju/assets/62152053/9f0e97e1-4b60-4a97-9dff-3291203a34c7)
