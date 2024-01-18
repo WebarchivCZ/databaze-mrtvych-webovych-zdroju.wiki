@@ -56,3 +56,5 @@ Databáze obsahuje několik parametrů, které vychází z API naší aplikace E
 * Index mrtvosti - index, kterým vyhodnocujeme ohrožení zdroje, který se skládá z několika parametrů (metadata stránek, obsah stránek, informace z whois databáze)
 
 Důležitým zobrazovacím prvkem je graf umožňující zobrazit úhyn webů v čase. Web dále zobrazuje jako hlavní údaj počet dosavadně identifikovaných mrtvých webů a procentuální vyjádření z celkového počtu sledovaných webových stránek. Dále nabízíme uživateli dvě tabulky, které se obě dají uložit jako CSV – seznam mrtvých webů celkově a seznam všech trackovaných webů. Každý rok se také uloží statistika úhynu webů daného roku, neboť statistiky dosavadní jsou generované dynamicky.
+
+**Kontroly lze nastavit dle potřeb kurátora, rychlost kontrol je ovlivněna technickými podmínkami, jako je výkon serveru a vytížení sítě.**
